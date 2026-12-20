@@ -1,18 +1,16 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 
-import tailwind from "@astrojs/tailwind";
-
 import react from "@astrojs/react";
 import { imageService } from "@unpic/astro/service";
 
 import sitemap from "@astrojs/sitemap";
+import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
   site: "https://www.amrelshehaby.com/",
   integrations: [
-    tailwind({ applyBaseStyles: false }),
     react(),
     sitemap({
       i18n: {
@@ -24,6 +22,9 @@ export default defineConfig({
       },
     }),
   ],
+  vite: {
+    plugins: [tailwindcss()],
+  },
   image: {
     service: imageService(),
   },
