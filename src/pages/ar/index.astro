@@ -3,6 +3,7 @@ import Layout from "@/layouts/Layout.astro";
 import { Image } from "astro:assets";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import leksellGkIcon from "@/assets/images/leksell-gk-icon.jpg" with { type: "image/jpeg" };
+import amrElshehaby from "@/assets/images/amr_elshehaby.jpeg" with { type: "image/jpeg" };
 import { Header } from "@/components/header";
 import { Button } from "@/components/ui/button";
 import { getLangFromUrl, useTranslations } from "@/i18n/utils";
@@ -21,11 +22,14 @@ const t = useTranslations(lang);
   />
 
   <div class="grid md:grid-cols-2 gap-8 items-start">
+    <Image
+      src={amrElshehaby}
+      alt="Dr. Amr El-Shehaby"
+      class="mx-auto mb-4 block w-full max-w-56 rounded-lg shadow-lg md:mx-0 md:max-w-full"
+    />
     <div>
       <h2 class="text-2xl font-semibold mb-4">{t("home.body.heading")}</h2>
-      <p class="mb-4">
-        {t("home.body.paragraph")}
-      </p>
+      <p class="mb-4">{t("home.body.paragraph")}</p>
       <Image
         src={leksellGkIcon}
         alt="Gamma Knife Radiosurgery Illustration"
@@ -35,9 +39,9 @@ const t = useTranslations(lang);
         Gamma Knife radiosurgery: Delivered with surgical precision
       </blockquote>
       <a href=`gamma-knife/`>
-        <Button className="w-full mt-4"
-          >{t("home.gamma-knife-link").toString()}</Button
-        >
+        <Button className="w-full mt-4">
+          {t("home.gamma-knife-link").toString()}
+        </Button>
       </a>
     </div>
     <div class="space-y-6">
@@ -47,7 +51,9 @@ const t = useTranslations(lang);
         </CardHeader>
         <CardContent>
           <ul>
-            {t("home.qualifications.content").map((t: string) => <li>{t}</li>)}
+            {t("home.qualifications.content").map((t: string) => (
+              <li>{t}</li>
+            ))}
           </ul>
         </CardContent>
       </Card>
@@ -58,7 +64,9 @@ const t = useTranslations(lang);
         </CardHeader>
         <CardContent>
           <ul>
-            {t("home.experience.content").map((t: string) => <li>{t}</li>)}
+            {t("home.experience.content").map((t: string) => (
+              <li>{t}</li>
+            ))}
           </ul>
         </CardContent>
       </Card>
@@ -67,11 +75,11 @@ const t = useTranslations(lang);
           <CardTitle>{t("home.specializations.title").toString()}</CardTitle>
         </CardHeader>
         <CardContent>
-          <p class="mb-2">
-            {t("home.specializations.description")}
-          </p>
+          <p class="mb-2">{t("home.specializations.description")}</p>
           <ul>
-            {t("home.specializations.content").map((t: string) => <li>{t}</li>)}
+            {t("home.specializations.content").map((t: string) => (
+              <li>{t}</li>
+            ))}
           </ul>
         </CardContent>
       </Card>
