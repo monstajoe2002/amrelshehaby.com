@@ -36,36 +36,28 @@ const t = useTranslations(lang);
       <blockquote class="mt-6 border-l-2 pl-6 italic">
         Gamma Knife radiosurgery: Delivered with surgical precision
       </blockquote>
-      <h2 class="text-2xl font-semibold my-4">
-        {t("gamma-knife.what-is-gk")}
-      </h2>
-      <p class="mb-4">
-        {t("gamma-knife.what-is-gk.description")}
-      </p>
+      <h2 class="text-2xl font-semibold my-4">{t("gamma-knife.what-is-gk")}</h2>
+      <p class="mb-4">{t("gamma-knife.what-is-gk.description")}</p>
       <h3>{t("gamma-knife.what-is-gk.key-benefits.title")}</h3>
       <ul class="list-disc pl-5 mb-4">
-        {
-          t("gamma-knife.what-is-gk.key-benefits").map((benefit) => (
-            <li>{benefit}</li>
-          ))
-        }
+        {t("gamma-knife.what-is-gk.key-benefits").map((benefit) => (
+          <li>{benefit}</li>
+        ))}
       </ul>
     </div>
 
     <div class="space-y-6">
       <Card>
         <CardHeader>
-          <CardTitle
-            >{t("gamma-knife.conditions-treated.title").toString()}</CardTitle
-          >
+          <CardTitle>
+            {t("gamma-knife.conditions-treated.title").toString()}
+          </CardTitle>
         </CardHeader>
         <CardContent>
           <ul class="list-disc pl-5 space-y-2">
-            {
-              t("gamma-knife.conditions-treated").map((condition) => (
-                <li>{condition}</li>
-              ))
-            }
+            {t("gamma-knife.conditions-treated").map((condition) => (
+              <li>{condition}</li>
+            ))}
           </ul>
         </CardContent>
       </Card>
@@ -117,15 +109,11 @@ const t = useTranslations(lang);
         />
       </div>
     </div>
-    <p class="mt-6">
-      {t("gamma-knife.treatment-process.end")}
-    </p>
+    <p class="mt-6">{t("gamma-knife.treatment-process.end")}</p>
   </div>
   <div class="mt-12">
-    <h2 class="mb-6">{t("useful-links")}</h2>
-    <ul
-      class="space-y-4 grid md:grid-cols-2 gap-8 items-start list-none min-w-fit"
-    >
+    <h2 class="mb-6">روابط مفيدة</h2>
+    <ul class="space-y-4 grid md:grid-cols-2 gap-8 items-start list-none min-w-fit">
       <li class="font-arabic">
         جراحة مخ… من غير مشرط؟
         <YouTube class="mt-4 rounded-lg" id="I3gKmmCHbdY" />
