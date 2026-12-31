@@ -7,9 +7,12 @@ import { imageService } from "@unpic/astro/service";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
+import vercel from "@astrojs/vercel";
+
 // https://astro.build/config
 export default defineConfig({
   site: "https://www.amrelshehaby.com/",
+
   integrations: [
     react(),
     sitemap({
@@ -22,10 +25,14 @@ export default defineConfig({
       },
     }),
   ],
+
   vite: {
     plugins: [tailwindcss()],
   },
+
   image: {
     service: imageService(),
   },
+
+  adapter: vercel(),
 });
