@@ -22,7 +22,6 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@unpic/astro": "^1.0.2",
     "add": "^2.0.9",
     "astro": "7.5.2",
     "astro-embed": "^0.14.0",

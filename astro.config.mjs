@@ -2,7 +2,6 @@
 import { defineConfig } from "astro/config";
 
 import react from "@astrojs/react";
-import { imageService } from "@unpic/astro/service";
 
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
@@ -28,10 +27,6 @@ export default defineConfig({
 
   vite: {
     plugins: [tailwindcss()],
-  },
-
-  image: {
-    service: imageService(),
   },
 
   adapter: vercel(),
